@@ -1,0 +1,29 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="96" cy="96" r="96" fill="url(#paxgy_rim)"/>
+    <circle cx="96" cy="96" r="92.25" fill="url(#paxgy_gold)" stroke="url(#paxgy_edge)"/>
+    <path fill-rule="evenodd" d="M96 33a52.125 52.125 0 0 1 0 104.25V159a52.125 52.125 0 0 1 0-104.25V33ZM55.5 136.5a57.276 33.75 -45 1 0 81-81 57.276 33.75 -45 1 0-81 81Z" fill="url(#paxgy_mark)"/>
+    <path d="M96 54.75C96 77.53 113.66 96.5 136.5 96.5C113.66 96.5 96 114.47 96 137.25C96 114.47 78.34 96.5 55.5 96.5C78.34 96.5 96 77.53 96 54.75Z" fill="url(#paxgy_mark)"/>
+    <defs>
+        <linearGradient id="paxgy_rim" x1="35" y1="21" x2="157" y2="171" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#B79700"/>
+            <stop offset=".24" stop-color="#F8DD00"/>
+            <stop offset=".46" stop-color="#45EBD2"/>
+            <stop offset=".67" stop-color="#FEF07A"/>
+            <stop offset="1" stop-color="#C39F00"/>
+        </linearGradient>
+        <linearGradient id="paxgy_gold" x1="30" y1="30" x2="162" y2="162" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#F0D52B"/>
+            <stop offset=".5" stop-color="#FFF385"/>
+            <stop offset="1" stop-color="#EFD327"/>
+        </linearGradient>
+        <linearGradient id="paxgy_edge" x1="25" y1="27" x2="167" y2="165" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#AD8D00"/>
+            <stop offset=".5" stop-color="#FFF289"/>
+            <stop offset="1" stop-color="#AB8B00"/>
+        </linearGradient>
+        <linearGradient id="paxgy_mark" x1="145" y1="45" x2="47" y2="147" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#DBBA00"/>
+            <stop offset="1" stop-color="#856500"/>
+        </linearGradient>
+    </defs>
+</svg>

@@ -94,6 +94,7 @@ import _OMG from '../icons/OMG.svg';
 import _OP from '../icons/OP.svg';
 import _OUSD from '../icons/OUSD.svg';
 import _PAXG from '../icons/PAXG.svg';
+import _PAXGy from '../icons/PAXGy.svg';
 import _PENDLE from '../icons/PENDLE.svg';
 import _PERP from '../icons/PERP.svg';
 import _PICKLE from '../icons/PICKLE.svg';
@@ -154,6 +155,7 @@ import _UNIV2UNIETH from '../icons/UNIV2UNIETH.svg';
 import _UNIV2USDCETH from '../icons/UNIV2USDCETH.svg';
 import _UNIV2WBTCDAI from '../icons/UNIV2WBTCDAI.svg';
 import _UNIV2WBTCETH from '../icons/UNIV2WBTCETH.svg';
+import _USAT from '../icons/USAT.svg';
 import _USD3 from '../icons/USD3.svg';
 import _USDA from '../icons/USDA.svg';
 import _USDC from '../icons/USDC.svg';
@@ -416,6 +418,7 @@ export default {
   'OP': _OP,
   'OUSD': _OUSD,
   'PAXG': _PAXG,
+  'PAXGy': _PAXGy,
   'PENDLE': _PENDLE,
   'PERP': _PERP,
   'PICKLE': _PICKLE,
@@ -496,6 +499,7 @@ export default {
   'UNIV2USDCETH': _UNIV2USDCETH,
   'UNIV2WBTCDAI': _UNIV2WBTCDAI,
   'UNIV2WBTCETH': _UNIV2WBTCETH,
+  'USAT': _USAT,
   'USD3': _USD3,
   'USDA': _USDA,
   'USDC': _USDC,
